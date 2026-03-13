@@ -3,7 +3,7 @@ site_description: Notes on QA Automation, Git and Manual Testing by Sachin Kn
 site_author: Sachin Kn
 
 repo_name: sachin-kn
-repo_url: https://github.com/sachinknsachi/
+repo_url: https://github.com/kn-sachin/
 
 plugins:
   - search
@@ -92,7 +92,7 @@ nav:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/sachinknsachi/
+      link: https://github.com/kn-sachin/
     - icon: fontawesome/brands/linkedin
       link: https://www.linkedin.com/in/sachin-kn/
     - icon: fontawesome/brands/instagram
