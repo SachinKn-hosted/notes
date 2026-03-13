@@ -26,8 +26,9 @@ theme:
     - navigation.indexes
     # - navigation.footer
 
-# indigo, red, pink, purple, deep purple, blue, light blue, cyan, teal, green, light green,
-# yellow, amber, orange, deep orange, brown, grey, blue grey, black, white, lime
+  # Available theme colors:
+    # indigo, red, pink, purple, deep purple, blue, light blue, cyan, teal, green, light green,
+    # yellow, amber, orange, deep orange, brown, grey, blue grey, black, white, lime
 
   palette:
     - scheme: default
