@@ -33,7 +33,7 @@ jobs:
         uses: peaceiris/actions-gh-pages@v4
         with:
           personal_token: ${{ secrets.ETHERNAL_GH_PAGES_TOKEN }}
-          external_repository: https://github.com/eternalGatherings/notes.git
+          external_repository: eternalGatherings/notes
           publish_branch: gh-pages
           publish_dir: ./site
           cname: notes.sachinkn.in
